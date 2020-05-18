@@ -1,0 +1,1 @@
+_added an additional time lag between input and generation of password._
