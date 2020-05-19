@@ -1,5 +1,5 @@
 # update 1.0.4 #
 
-* **NEW LOADING ICON** *
+* **NEW LOADING ICON** 
 
-* **MINOR BUG FIXES** *
+* **MINOR BUG FIXES** 
